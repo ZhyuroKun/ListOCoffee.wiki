@@ -48,24 +48,29 @@
 - Gravel's Veinminer & Treecapitator
   - dynamic durability deduction
 
-### Artifacts
-- Not Enough Items
-  - no equippable means tho
-
 ### Tombstone
 - Better Tombstone
-  - nor simple or sophisticated, balancedly decent
+  - yes
 
-### Target Dummy
-- Training Dummy
+### Sounds
+- Better Sounds
+  - tho i really wanted to create my own
+
+### Animations
+- Actions & Stuff
+ - yes
+
+### Toolbet
+- Red Tool Swapper
+  - yes
+
+### XP Tome
+- Experience Tome
+
+### Dungeon Crawl
+- Simple Roguelike Dungeon
+
+### Villager Guards
+- Quests & Guards
 
 ### 
-
-
-
-
-
-
-
-
-
