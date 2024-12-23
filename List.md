@@ -1,14 +1,25 @@
-### Notes:
-- Grass
+### Features:
+
+- Extra Grass
+
 - Taller Trees
-- Ground Patch
-- Stone Boulder w/ Ores
-- Bush
-- 
-- 
-- 
-- 
-- 
+
+- Ground Patches:
+  - Coarse Dirt Patch in:
+    - Savanna
+  - Mud Patch in:
+    - Woodland Biomes
+    - Swamp
+  - Packed Mud Patch in:
+    - Aridland Biomes
+
+- Stone Boulder w/ Ores in:
+  - a
+  - b
+  - c
+
+- Leaves Bushes
+***
 
 
 ### Unmodified:
@@ -19,6 +30,7 @@
 - 
 - 
 - 
+***
 
 ### Ocean:
 - Nautilus Shell Sand
@@ -47,3 +59,13 @@
 ### Grove:
 - Stone Boulder w/ Ores
 - Spruce Bush
+
+### Snowy Slopes:
+- Stone Boulder w/ Ores
+
+### Extreme Hills:
+- Stone Boulder w/ Ores
+- Oak Bush
+- Spruce Bush
+
+### 
