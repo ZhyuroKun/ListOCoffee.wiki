@@ -4,14 +4,21 @@
 - Ground Patch
 - Stone Boulder w/ Ores
 - Bush
+- 
+- 
+- 
+- 
+- 
 
 
-
-
-
-
-
-
+### Unmodified:
+- Jagged Peaks
+- Frozen Peaks
+- Stony Peaks
+- 
+- 
+- 
+- 
 
 ### Ocean:
 - Nautilus Shell Sand
@@ -28,15 +35,6 @@
 - Mycelium Grass
 - Huge Mushrooms Height Variations
 
-### Stony Peaks:
-- Granite Patch
-- Diorite Patch
-- Andesite Patch
-
-### Frozen Peaks:
-- Ice Spike
-- Blue Ice Patch
-
 ### Meadow:
 - Stone Boulder w/ Ores
 - Oak Bush
@@ -47,4 +45,5 @@
 - Cherry Bush
 
 ### Grove:
-- 
+- Stone Boulder w/ Ores
+- Spruce Bush
