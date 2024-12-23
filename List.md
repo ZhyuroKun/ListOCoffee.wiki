@@ -32,7 +32,8 @@
 - Snowy Slopes, Beach & Plains
 - River & Frozen River
 - Pale Garden
-- Mangrove Swamp 
+- Mangrove Swamp
+- Ice Spikes
 ***
 
 ### Ocean:
@@ -83,5 +84,9 @@
 ### Stony Shore:
 - Stone Spike
 - Stone Pond
+
+### Plains & Sunflower Plains:
+- Stone Boulder w/ Ores
+- Oak Bush
 
 ### 
