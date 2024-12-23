@@ -1,3 +1,8 @@
+### Notable Mods:
+- Project: Vibrant
+- Immersive Weathering
+***
+
 ### Features:
 
 - Extra Grass
@@ -23,12 +28,10 @@
 
 
 ### Unmodified:
-- Jagged Peaks
-- Frozen Peaks
-- Stony Peaks
-- 
-- 
-- 
+- Jagged, Frozen & Stony Peaks
+- River & Frozen River
+- Pale Garden
+- Mangrove Swamp
 ***
 
 ### Ocean:
@@ -71,9 +74,10 @@
 - Stone Boulder w/ Ores
 - Dark Bush
 
-### Pale Garden:
-- Stone Boulder W/ Ores
-- Pale Bush
-
 ### Jungle & Bamboo Jungle:
 - Stone Boulder W/ Ores
+
+### Swamp:
+- Stone Boulder w/ Ores
+- Oak Bush
+- Water Lily
