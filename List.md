@@ -29,19 +29,16 @@
 
 ### Unmodified:
 - Jagged, Frozen & Stony Peaks
+- Snowy Slopes, Beach & Plains
 - River & Frozen River
 - Pale Garden
-- Mangrove Swamp
+- Mangrove Swamp 
 ***
 
 ### Ocean:
-- Nautilus Shell Sand
-- Nautilus Shell Gravel
-- Nautilus Mob
 - Intact Ship
 
 ### Mooshroom Island:
-- Mushroom Colony
 - Mycelium Grass
 - Mushroom Cap
 
@@ -57,9 +54,6 @@
 ### Grove, Taiga, Redwood Forest, Snowy Taiga, :
 - Stone Boulder w/ Ores
 - Spruce Bush
-
-### Snowy Slopes:
-- Stone Boulder w/ Ores
 
 ### Extreme Hills:
 - Stone Boulder w/ Ores
@@ -81,3 +75,13 @@
 - Stone Boulder w/ Ores
 - Oak Bush
 - Water Lily
+
+### Beach:
+- Shelly Sand
+- Sandy Grass
+
+### Stony Shore:
+- Stone Spike
+- Stone Pond
+
+### 
