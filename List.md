@@ -89,4 +89,9 @@
 - Stone Boulder w/ Ores
 - Oak Bush
 
-### 
+### Desert:
+- Sandstone Boulder
+- Terracotta Boulder
+- Sandy Grass
+- Cobbled Sandstone
+- Cactus Flower
