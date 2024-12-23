@@ -29,7 +29,6 @@
 - 
 - 
 - 
-- 
 ***
 
 ### Ocean:
@@ -37,17 +36,13 @@
 - Nautilus Shell Gravel
 - Nautilus Mob
 - Intact Ship
-- Clay Patch
-- Gravel Patch
-- Sand Patch
-- Dirt Patch
 
 ### Mooshroom Island:
 - Mushroom Colony
 - Mycelium Grass
-- Huge Mushrooms Height Variations
+- Mushroom Cap
 
-### Meadow:
+### Meadow, Forest & Flower Forest:
 - Stone Boulder w/ Ores
 - Oak Bush
 - Birch Bush
@@ -56,7 +51,7 @@
 - Stone Boulder w/ Ores
 - Cherry Bush
 
-### Grove:
+### Grove, Taiga, Redwood Forest, Snowy Taiga, :
 - Stone Boulder w/ Ores
 - Spruce Bush
 
@@ -68,4 +63,17 @@
 - Oak Bush
 - Spruce Bush
 
-### 
+### Birch Forest & Tall Birch Forest:
+- Stone Boulder w/ Ores
+- Birch Bush
+
+### Dark Forest:
+- Stone Boulder w/ Ores
+- Dark Bush
+
+### Pale Garden:
+- Stone Boulder W/ Ores
+- Pale Bush
+
+### Jungle & Bamboo Jungle:
+- Stone Boulder W/ Ores
