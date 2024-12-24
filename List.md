@@ -92,6 +92,35 @@
 ### Desert:
 - Sandstone Boulder
 - Terracotta Boulder
+- Sandstone Patch
+- Terracotta Patch
 - Sandy Grass
-- Cobbled Sandstone
 - Cactus Flower
+
+### Savanna:
+- Stone Boulder w/ Ores
+- Savanna Bush
+- Coarse Dirt Boulder
+
+### Mutated Savanna:
+- Stone Boulder w/ Ores
+- Savanna Bush
+
+### Mesa & Mesa Bryce:
+- Stone Boulder w/ Ores
+- Oak Bush
+- Red Sandstone Boulder
+- Terracotta Boulder
+- Red Sandstone Patch
+- Terracotta Patch
+- Red Sandy Grass
+- Cactus Flower
+
+### Wooded Mesa:
+- Stone Boulder w/ Ores
+- Oak Bush
+- Terracotta Boulder
+- Terracotta Patch
+- Cactus Flower
+
+### 
