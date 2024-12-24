@@ -36,6 +36,10 @@
 - Pale Garden
 - Mangrove Swamp
 - Ice Spikes
+- Deep Dark
+- Driptstone Cave
+- Lush Cave
+- 
 ***
 
 ### Ocean:
