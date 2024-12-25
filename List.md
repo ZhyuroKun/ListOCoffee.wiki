@@ -26,6 +26,8 @@
 - Leaves Bushes
 
 - Pond
+
+- Spike
 ***
 
 
@@ -39,7 +41,10 @@
 - Deep Dark
 - Driptstone Cave
 - Lush Cave
-- 
+- Crimson Forest
+- Warped Forrest
+- Basalt Deltas
+- The End
 ***
 
 ### Ocean:
@@ -129,4 +134,12 @@
 - Terracotta Patch
 - Cactus Flower
 
-### 
+### Nether Wastes:
+- Blackstone Patch
+- Blackstone Boulder
+- Lava Pond
+- Huge Mushrooms
+
+### Soul Sand Valley:
+- Blackstone Patch
+- Blackstone Boulder
