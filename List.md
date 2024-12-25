@@ -44,7 +44,6 @@
 - Crimson Forest
 - Warped Forrest
 - Basalt Deltas
-- The End
 ***
 
 ### Ocean:
@@ -143,3 +142,7 @@
 ### Soul Sand Valley:
 - Blackstone Patch
 - Blackstone Boulder
+
+### The End:
+- Obsidian Patch
+- Obsidian Spike
