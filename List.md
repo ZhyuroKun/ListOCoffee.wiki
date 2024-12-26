@@ -49,6 +49,9 @@
 ### Ocean:
 - Intact Ship
 
+### Frozen Ocean, Frozen Peaks & Ice Spikes:
+- Ice Dripstone
+
 ### Mooshroom Island:
 - Mycelium Grass
 - Mushroom Cap
