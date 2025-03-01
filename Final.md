@@ -1,22 +1,12 @@
 ### Features:
 
 - Extra Grasses:
-  - Increses Vanilla Grass generation rate & Allows it to generate outside:
+  - Increses Grass generation rate & Allows it to generate outside:
     - Snowy Plains
     - Snowy Taiga
     - Grove
-  - Frosty Grass in:
-    - Snowy Plains
-    - Snowy Taiga
-    - Grove
-  - Sandy Grass outside:
-    - Snowy Beach
-    - Frozen River
-  - Frosty Sandy Grass in:
-    - Snowy Beach
-    - Frozen River
-  - Red Sandy Grass in:   
-    - Mesa
+  - Increses Dry Grass generation rate & Allows it to generate in:
+    - Beach
 
 - Taller Trees applies to:
   - (Non-Fancy) Oak Tree
@@ -25,6 +15,14 @@
 - Fallen Trees:
   - Fallen Oak Tree in:
     - Swamp
+  - Additional Fallen Trees for:
+    - Mega Jungle
+    - Acacia
+    - Dark Oak
+    - Cherry
+    - Mangrove
+    - Tall Mangrove
+    - Pale Oak
 
 - Ground Patches:
   - Coarse Dirt Patch in:
