@@ -9,8 +9,10 @@
     - Beach
 
 - Taller Trees applies to:
-  - (Non-Fancy) Oak Tree
-  - (Non-Tall) Birch Tree
+  - (Non-Fancy) Oak
+  - Birch
+  - Tall Birch
+  - (Non-Mega) Jungle
 
 - Fallen Trees:
   - Fallen Oak Tree in:
