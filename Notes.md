@@ -14,6 +14,7 @@
   - Wild Wheat
   - Stone Patches
   - Stone Boulder
+  - Stone Column
   - Mud Patches
 
 - Swamp & Grassy Biomes:
@@ -69,15 +70,16 @@
 - Flowery Biomes:
   - Purple Tulip
 
-- Savanna:
-  - Coarse Dirt Patches
+- Oak Forest, Birch Forest & Savanna:
+  - Coarse Dirt Ground
+  - Cobblestone Boulder
 
-- Taiga:
-  - Podzol Patches
+- Taiga & Dark Oak Forest:
+  - Podzol Ground
   - Cobblestone Boulder
 
 - Jungle Hills:
-  - Terracota Patches
+  - Terracota Ground
 
 - Cave:
   - Cobweb
@@ -109,12 +111,8 @@
   - Stone Boulder
   - Wild Cherry Tree
 
-- Oak & Birch Forests:
-  - Coarse Dirt Ground
-  - Cobblestone Boulder
-
-- Dark Oak Forest:
-  - Podzol Ground
+- Pale Oak Forest:
+  - Cobweb
 
 - 
 
