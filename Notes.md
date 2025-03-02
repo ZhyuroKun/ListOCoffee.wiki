@@ -74,6 +74,7 @@
 
 - Taiga:
   - Podzol Patches
+  - Cobblestone Boulder
 
 - Jungle Hills:
   - Terracota Patches
@@ -83,6 +84,8 @@
   - Cobvine
   - Cobroot
   - Cave Spider Egg
+  - Mycelium Patches
+    - Huge Mushrooms grows on it
 
 - Soul Sand Valley:
   - Withered Bone Block
@@ -102,7 +105,11 @@
   - Hot Spring
     - Water Pool with Blackstone as the Edge
 
-- Forests:
+- Flower Forest:
+  - Stone Boulder
+  - Wild Cherry Tree
+
+- Oak & Birch Forests:
   - Coarse Dirt Ground
   - Cobblestone Boulder
 
