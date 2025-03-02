@@ -17,6 +17,8 @@
   - Stone Boulder
   - Cobblestone Patches
     - Generates in Stone Boulder
+  - Moss Carpet Patches
+    - Generates on Stone Boulder
   - Mud Patches
 
 - Swamp & Grassy Biomes:
