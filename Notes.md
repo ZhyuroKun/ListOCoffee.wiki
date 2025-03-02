@@ -32,7 +32,6 @@
 
 - Nether Wastes:
   - Pink Crystal
-  - Pink Crystal Block
   - Lava Pool
     - Magma Block as the Pool Edge
   - Blaze Sprouts
@@ -85,13 +84,10 @@
   - Cave Spider Egg
 
 - Soul Sand Valley:
-  - Withered Bone
-  - Withered Bonemeal
   - Withered Bone Block
   - Withered Bone Fossil
   - Withered Roots
   - Soul Crystal
-  - Soul Crystal Block
 
 - 
 
