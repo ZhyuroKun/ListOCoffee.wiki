@@ -17,7 +17,7 @@
     - Mossy Cobblestone
 
 - Nether Wastes & Crimson Forest:
-  - Pink Crystal
+  - Crimson Crystal
 
 
 
