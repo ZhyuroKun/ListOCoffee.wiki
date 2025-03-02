@@ -1,6 +1,9 @@
+- Swamp:
+  - Mud Ground
+
 - Swamp & Mangrove Swamp:
-  - Mud Patches
   - Glowing Plant
+  - Water Lily
 
 - Arid Biomes:
   - Dead Bush:
@@ -10,12 +13,19 @@
   - Tree Bushes
   - Wild Wheat
   - Stone Patches
+  - Mud Patches
+
+- Swamp & Grassy Biomes:
+  - Water Pool
+    - Mud as the Pool Edge
 
 - Stony Biomes:
   - Patches of:
     - Cobblestone
     - Mossy Cobblestone
-
+  - Lava Pool
+    - Basalt as the Pool Edge
+  
 - Arid & Stony Biomes:
   - Dead Grass
 
@@ -24,9 +34,10 @@
   - Pink Crystal Block
   - Lava Pool
     - Magma Block as the Pool Edge
-  - Magma Spikes
-  - Magma Coral
-  - Magma Vent
+  - Blaze Spikes
+  - Blaze Coral
+  - Blaze Vent
+  - Blaze Flower
 
 - Tree-sparse Biomes:
   - Universal Pine Trees
@@ -34,11 +45,13 @@
   - Leafless Fancy Oak Tree
 
 - Sandy Biomes:
+  - Dune Ground
   - Sandstone Patches
   - Dry Grass
   - Tall Dry Grass
 
 - Red Sandy Biomes:
+  - Red Dune Ground
   - Red Sandstone Patches
 
 - Wet-Shallow Water Biomes:
