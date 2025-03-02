@@ -13,6 +13,7 @@
   - Tree Bushes
   - Wild Wheat
   - Stone Patches
+  - Stone Boulder
   - Mud Patches
 
 - Swamp & Grassy Biomes:
@@ -100,6 +101,13 @@
 - Snowy Biomes:
   - Hot Spring
     - Water Pool with Blackstone as the Edge
+
+- Forests:
+  - Coarse Dirt Ground
+  - Cobblestone Boulder
+
+- Dark Oak Forest:
+  - Podzol Ground
 
 - 
 
