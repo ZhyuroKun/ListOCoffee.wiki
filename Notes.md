@@ -89,5 +89,13 @@
   - Withered Roots
   - Soul Crystal
 
+- The End:
+  - Amethyst
+  - Crying Obsidian Patches
+  - End Soil Ground
+  - Crying End Stone Patches
+  - Chorus End Stone Patches
+  - Chorus Grass
+
 - 
 
