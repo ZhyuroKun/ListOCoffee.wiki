@@ -87,8 +87,8 @@
   - Podzol Ground
   - Cobblestone Boulder
 
-- Jungle Hills:
-  - Terracota Ground
+- Jungle Hills & Savanna:
+  - Terracota Patches
 
 - Cave:
   - Cobweb
@@ -138,5 +138,13 @@
   - Podzol Patches
   - Gravel Patches
   - Azalea Bushes
+
+- Basalt Deltas:
+  - Basalt Vent
+
+- Deep Dark:
+  - Sculk Bone
+  - Sculk Bone Fossil
+  - Sculk Grass
 
 - 
