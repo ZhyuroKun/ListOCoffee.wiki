@@ -16,18 +16,32 @@
     - Cobblestone
     - Mossy Cobblestone
 
-- Nether:
-  - Magmarack
-
 - Nether Wastes & Crimson Forest:
-  - Crimson Crystal
+  - Pink Crystal
+  - Pink Crystal Block
+
+- Nether Wastes:
+  - Lava Pool
+    - Magma Block as the Pool Edge
+  - Magma Spikes
+  - Magma Coral
+  - Magma Vent
 
 - Tree-sparse Biomes:
   - Universal Pine Trees
   - Leafless Oak Tree
   - Leafless Fancy Oak Tree
 
-- 
+- Sandy Biomes:
+  - Sandstone Patches
+  - Dry Grass
+
+- Red Sandy Biomes:
+  - Red Sandstone Patches
+
+- Shallow Water Biomes:
+  - Cattail
+  - Marsh
 
 
 
