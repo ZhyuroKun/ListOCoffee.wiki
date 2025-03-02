@@ -35,10 +35,10 @@
   - Pink Crystal Block
   - Lava Pool
     - Magma Block as the Pool Edge
-  - Blaze Spikes
+  - Blaze Sprouts
   - Blaze Coral
   - Blaze Vent
-  - Blaze Flower
+  - Blaze Poppy
 
 - Tree-sparse Biomes:
   - Universal Pine Trees
@@ -67,7 +67,7 @@
   - Dripstone Spikes
 
 - Flowery Biomes:
-  - Purple Flower
+  - Purple Tulip
 
 - Savanna:
   - Coarse Dirt Patches
@@ -93,5 +93,5 @@
   - Soul Crystal
   - Soul Crystal Block
 
-
+- 
 
