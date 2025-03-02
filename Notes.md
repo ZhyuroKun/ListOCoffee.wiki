@@ -15,7 +15,6 @@
   - Wild Wheat
   - Stone Patches
   - Stone Boulder
-  - Stone Column
   - Mud Patches
 
 - Swamp & Grassy Biomes:
@@ -23,13 +22,14 @@
     - Mud as the Pool Edge
 
 - Stony Biomes:
-  - Patches of:
-    - Cobblestone
-    - Mossy Cobblestone
+  - Cobblestone Patches
   - Magma Block Patches
   - Lava Pool
     - Basalt as the Pool Edge
-  
+
+- Grassy & Stony Biomes:
+  - Stone Column
+
 - Arid & Stony Biomes:
   - Dead Grass
 
@@ -57,7 +57,7 @@
   - Red Dune Ground
   - Red Sandstone Patches
 
-- Wet-Shallow Water Biomes:
+- Shallow Water Biomes:
   - Cattail
   - Marsh
   - Reeds
@@ -70,6 +70,10 @@
 
 - Flowery Biomes:
   - Purple Tulip
+
+- Savanna:
+  - Termite Mound
+    - Made of Coarse Dirt
 
 - Oak Forest, Birch Forest & Savanna:
   - Coarse Dirt Ground
@@ -116,8 +120,7 @@
   - Cobweb as Pale Oak Tree Decoration
 
 - Fallen Trees:
+  - Universal Variants
   - Mushroom Decoration
   - Moss Carpet Decoration
-
-
 
