@@ -23,6 +23,7 @@
   - Patches of:
     - Cobblestone
     - Mossy Cobblestone
+  - Magma Block Patches
   - Lava Pool
     - Basalt as the Pool Edge
   
@@ -57,8 +58,6 @@
 - Wet-Shallow Water Biomes:
   - Cattail
   - Marsh
-
-- Arid-Shallow Water Biomes:
   - Reeds
 
 - Mushroom Island:
@@ -85,7 +84,14 @@
   - Cobroot
   - Cave Spider Egg
 
-- 
+- Soul Sand Valley:
+  - Withered Bone
+  - Withered Bonemeal
+  - Withered Bone Block
+  - Withered Bone Fossil
+  - Withered Roots
+  - Soul Crystal
+  - Soul Crystal Block
 
 
 
