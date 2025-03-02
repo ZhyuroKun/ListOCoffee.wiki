@@ -51,6 +51,7 @@
 - Sandy Biomes:
   - Dune Ground
   - Sandstone Patches
+  - Sandstone Boulder
   - Dry Grass
   - Tall Dry Grass
   - Oasis
@@ -59,6 +60,7 @@
 - Red Sandy Biomes:
   - Red Dune Ground
   - Red Sandstone Patches
+  - Red Sandstone Boulder
   - Oasis
     - Water Pool with Clay as the Edge
 
