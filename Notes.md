@@ -1,5 +1,6 @@
 - Swamp:
   - Mud Ground
+  - Mangrove-like Swamp Tree
 
 - Swamp & Mangrove Swamp:
   - Glowing Plant
@@ -112,7 +113,7 @@
   - Wild Cherry Tree
 
 - Pale Oak Forest:
-  - Cobweb
+  - Cobweb as Pale Oak Tree Decoration
 
 - 
 
