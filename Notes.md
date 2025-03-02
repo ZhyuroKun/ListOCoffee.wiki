@@ -5,17 +5,19 @@
 - Arid Biomes:
   - Dead Bush:
     - Tall Dead Bush
+  - Dead Grass
 
 - Grassy Biomes:
   - Tree Bushes
   - Wild Wheat
 
 - Stony Biomes:
-  - Dead Grass
-    - Generates on Stone & Gravel
   - Patches of:
     - Cobblestone
     - Mossy Cobblestone
+
+- Arid & Stony Biomes:
+  - Dead Grass
 
 - Nether Wastes & Crimson Forest:
   - Pink Crystal
@@ -64,7 +66,7 @@
 - Jungle Hills:
   - Terracota Patches
 
-
+- 
 
 
 
