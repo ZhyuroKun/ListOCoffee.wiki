@@ -8,6 +8,7 @@
 
 - Grassy Biomes:
   - Tree Bushes
+  - Wild Wheat
 
 - Stony Biomes:
   - Dead Grass
@@ -35,6 +36,7 @@
 - Sandy Biomes:
   - Sandstone Patches
   - Dry Grass
+  - Tall Dry Grass
 
 - Red Sandy Biomes:
   - Red Sandstone Patches
@@ -42,6 +44,25 @@
 - Shallow Water Biomes:
   - Cattail
   - Marsh
+  - Lily Pad
+
+- Mushroom Island:
+  - Mycelium Grass
+  - Mushroom Caps
+  - Dripstone Patches
+  - Dripstone Spikes
+
+- Flowery Biomes:
+  - Purple Flower
+
+- Savanna:
+  - Coarse Dirt Patches
+
+- Taiga:
+  - Podzol Patches
+
+- Jungle Hills:
+  - Terracota Patches
 
 
 
