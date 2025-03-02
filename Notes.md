@@ -2,13 +2,19 @@
   - Mud Patches
   - Glowing Plant
 
-- Dead Bush:
-  - Tall Dead Bush
+- Arid Biomes:
+  - Dead Bush:
+    - Tall Dead Bush
 
-- Tree Bushes
+- Grassy Biomes:
+  - Tree Bushes
 
-- Dead Grass
-  - Generates on Stone & Gravel
+- Stony Biomes:
+  - Dead Grass
+    - Generates on Stone & Gravel
+  - Patches of:
+    - Cobblestone
+    - Mossy Cobblestone
 
 
 
