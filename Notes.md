@@ -5,11 +5,11 @@
 - Arid Biomes:
   - Dead Bush:
     - Tall Dead Bush
-  - Dead Grass
 
 - Grassy Biomes:
   - Tree Bushes
   - Wild Wheat
+  - Stone Patches
 
 - Stony Biomes:
   - Patches of:
@@ -19,11 +19,9 @@
 - Arid & Stony Biomes:
   - Dead Grass
 
-- Nether Wastes & Crimson Forest:
+- Nether Wastes:
   - Pink Crystal
   - Pink Crystal Block
-
-- Nether Wastes:
   - Lava Pool
     - Magma Block as the Pool Edge
   - Magma Spikes
@@ -43,10 +41,12 @@
 - Red Sandy Biomes:
   - Red Sandstone Patches
 
-- Shallow Water Biomes:
+- Wet-Shallow Water Biomes:
   - Cattail
   - Marsh
-  - Lily Pad
+
+- Arid-Shallow Water Biomes:
+  - Reeds
 
 - Mushroom Island:
   - Mycelium Grass
@@ -66,8 +66,13 @@
 - Jungle Hills:
   - Terracota Patches
 
-- 
+- Cave:
+  - Cobweb
+  - Cobvine
+  - Cobroot
+  - Cave Spider Egg
 
+- 
 
 
 
