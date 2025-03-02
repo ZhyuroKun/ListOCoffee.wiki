@@ -16,8 +16,18 @@
     - Cobblestone
     - Mossy Cobblestone
 
+- Nether:
+  - Magmarack
+
 - Nether Wastes & Crimson Forest:
   - Crimson Crystal
+
+- Tree-sparse Biomes:
+  - Universal Pine Trees
+  - Leafless Oak Tree
+  - Leafless Fancy Oak Tree
+
+- 
 
 
 
