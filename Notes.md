@@ -97,5 +97,9 @@
   - Chorus End Stone Patches
   - Chorus Grass
 
+- Snowy Biomes:
+  - Hot Spring
+    - Water Pool with Blackstone as the Edge
+
 - 
 
