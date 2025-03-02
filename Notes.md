@@ -155,6 +155,7 @@
     - Basalt as the Pool Edge
   - Blackstone Ground
   - Tuff Ground
+  - Smooth Basalt Ground
   - Hot Spring
     - Water Pool with Clay as the Edge
 
