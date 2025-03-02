@@ -129,7 +129,7 @@
   - Moss Carpet Decoration
 
 - Stone Beach:
-  - Coral Pond
+  - Coral Pool
   - Moss Block Patches
   - Moss Carpet Patches
 
