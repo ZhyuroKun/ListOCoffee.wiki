@@ -15,6 +15,8 @@
   - Wild Wheat
   - Stone Patches
   - Stone Boulder
+  - Cobblestone Patches
+    - Generates in Stone Boulder
   - Mud Patches
 
 - Swamp & Grassy Biomes:
@@ -124,3 +126,15 @@
   - Mushroom Decoration
   - Moss Carpet Decoration
 
+- Stone Beach:
+  - Coral Pond
+  - Moss Block Patches
+  - Moss Carpet Patches
+
+- Cherry Grove:
+  - Wild Bamboo
+  - Podzol Patches
+  - Gravel Patches
+  - Azalea Bushes
+
+- 
