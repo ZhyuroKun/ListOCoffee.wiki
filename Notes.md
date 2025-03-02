@@ -27,9 +27,6 @@
 
 - Stony Biomes:
   - Cobblestone Patches
-  - Magma Block Patches
-  - Lava Pool
-    - Basalt as the Pool Edge
 
 - Grassy & Stony Biomes:
   - Stone Column
@@ -56,10 +53,14 @@
   - Sandstone Patches
   - Dry Grass
   - Tall Dry Grass
+  - Oasis
+    - Water Pool with Clay as the Edge
 
 - Red Sandy Biomes:
   - Red Dune Ground
   - Red Sandstone Patches
+  - Oasis
+    - Water Pool with Clay as the Edge
 
 - Shallow Water Biomes:
   - Cattail
@@ -78,6 +79,7 @@
 - Savanna:
   - Termite Mound
     - Made of Coarse Dirt
+  - Dry Mud Ground
 
 - Oak Forest, Birch Forest & Savanna:
   - Coarse Dirt Ground
@@ -87,7 +89,7 @@
   - Podzol Ground
   - Cobblestone Boulder
 
-- Jungle Hills & Savanna:
+- Jungle Hills:
   - Terracota Patches
 
 - Cave:
@@ -146,5 +148,14 @@
   - Sculk Bone
   - Sculk Bone Fossil
   - Sculk Grass
+
+- Stony Peaks:
+  - Magma Block Blob
+  - Lava Pool
+    - Basalt as the Pool Edge
+  - Blackstone Ground
+  - Tuff Ground
+  - Hot Spring
+    - Water Pool with Clay as the Edge
 
 - 
