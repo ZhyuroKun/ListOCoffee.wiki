@@ -16,6 +16,9 @@
     - Cobblestone
     - Mossy Cobblestone
 
+- Nether Wastes & Crimson Forest:
+  - Red Crystal
+
 
 
 
