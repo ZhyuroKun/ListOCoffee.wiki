@@ -92,6 +92,9 @@
   - Termite Mound
     - Made of Coarse Dirt
   - Dry Mud Ground
+  - Terracotta Patches
+  - Baobab Tree
+    - Dark Oak Tree with Acacia Log & Leaves
 
 - Oak Forest, Birch Forest & Savanna:
   - Coarse Dirt Ground
