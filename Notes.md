@@ -129,7 +129,6 @@
     - Obsidian
     - Crying Obsidian
   - Bone Fossil
-  - Stacking End Island
 
 - Snowy Biomes:
   - Hot Spring
