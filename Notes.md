@@ -72,6 +72,7 @@
   - Cattail
   - Marsh
   - Reeds
+  - Duckweed
 
 - Mushroom Island:
   - Mycelium Grass
@@ -81,6 +82,9 @@
 
 - Flowery Biomes:
   - Purple Tulip
+
+- Jungle:
+  - Clay Pool
 
 - Savanna:
   - Termite Mound
@@ -94,9 +98,6 @@
 - Taiga & Dark Oak Forest:
   - Podzol Ground
   - Cobblestone Boulder
-
-- Jungle Hills:
-  - Terracota Patches
 
 - Cave:
   - Cobweb
@@ -123,11 +124,12 @@
     - Smooth Basalt
   - Chorus Grass
   - Chorus Flower
-  - End Pond
+  - End Pool
   - Patches of:
     - Obsidian
     - Crying Obsidian
   - Bone Fossil
+  - Stacking End Island
 
 - Snowy Biomes:
   - Hot Spring
@@ -172,9 +174,9 @@
   - Tuff Ground
   - Smooth Basalt Ground
 
-- Extreme Hills:
+- Taiga & Extreme Hills:
   - Hot Spring
-    - Water Pool with Clay as the Edge
+    - Water Pool with Calcite as the Edge
 
 - Nether:
   - Nether Redstone Ore
