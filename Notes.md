@@ -174,4 +174,8 @@
   - Amethyst Patches
     - Generates in Obsidian Boulder
 
+- Ocean:
+  - Oxyral
+  - Hydro Torch
+
 - 
