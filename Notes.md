@@ -56,6 +56,7 @@
   - Tall Dry Grass
   - Oasis
     - Water Pool with Clay as the Edge
+  - Suspicious Sand Patches
 
 - Red Sandy Biomes:
   - Red Dune Ground
@@ -63,6 +64,9 @@
   - Red Sandstone Boulder
   - Oasis
     - Water Pool with Clay as the Edge
+
+- Gravely Biomes:
+  - Suspicious Gravel Patches
 
 - Shallow Water Biomes:
   - Cattail
@@ -180,6 +184,10 @@
 
 - Beach:
   - Palm Tree
-    - Acacia Tree with Jungle Log, Mangrove Leaves & Cocoa Bean
+    - Acacia Tree with Mangrove Log, Mangrove Leaves & Cocoa Bean
+
+- Icey Biomes:
+  - Thin Ice
+    - Breaks on Landed On
 
 - 
