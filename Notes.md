@@ -190,4 +190,7 @@
   - Thin Ice
     - Breaks on Landed On
 
+- Moss Carpet:
+  - Pileable
+
 - 
