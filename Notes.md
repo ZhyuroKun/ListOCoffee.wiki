@@ -158,8 +158,14 @@
   - Blackstone Ground
   - Tuff Ground
   - Smooth Basalt Ground
+
+- Extreme Hills:
   - Hot Spring
     - Water Pool with Clay as the Edge
+
+- Nether:
+  - Nether Redstone Ore
+  - Nether Lapis Lazuli Ore
 
 - Nether & The End:
   - Obsidian Boulder
