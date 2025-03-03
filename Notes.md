@@ -109,16 +109,12 @@
   - Soul Crystal
 
 - The End:
-  - Amethyst
-  - Crying Obsidian Patches
+  - Amethyst Column
   - End Soil Ground
-  - Crying End Stone Patches
-  - Chorus End Stone Patches
+  - Chorus End Stone Ground
   - Chorus Grass
-  - Crystal Column
   - Chorus Flower
   - End Pond
-  - Obsidian 
 
 - Snowy Biomes:
   - Hot Spring
@@ -164,5 +160,12 @@
   - Smooth Basalt Ground
   - Hot Spring
     - Water Pool with Clay as the Edge
+
+- Nether & The End:
+  - Obsidian Boulder
+  - Crying Obsidian Patches
+    - Generates in Obsidian Boulder
+  - Amethyst Patches
+    - Generates in Obsidian Boulder
 
 - 
