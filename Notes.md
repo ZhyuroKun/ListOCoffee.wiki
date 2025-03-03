@@ -115,6 +115,10 @@
   - Crying End Stone Patches
   - Chorus End Stone Patches
   - Chorus Grass
+  - Crystal Column
+  - Chorus Flower
+  - End Pond
+  - Obsidian 
 
 - Snowy Biomes:
   - Hot Spring
