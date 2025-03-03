@@ -113,12 +113,21 @@
   - Soul Crystal
 
 - The End:
-  - Amethyst Column
-  - End Soil Ground
-  - Chorus End Stone Ground
+  - Columns of:
+    - Amethyst
+    - Glowstone
+  - Grounds of:
+    - End Soil
+    - Chorus End Stone
+    - Blackstone
+    - Smooth Basalt
   - Chorus Grass
   - Chorus Flower
   - End Pond
+  - Patches of:
+    - Obsidian
+    - Crying Obsidian
+  - Bone Fossil
 
 - Snowy Biomes:
   - Hot Spring
