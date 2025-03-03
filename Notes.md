@@ -178,4 +178,8 @@
   - Oxyral
   - Hydro Torch
 
+- Beach:
+  - Palm Tree
+    - Acacia Tree with Jungle Log, Mangrove Leaves & Cocoa Bean
+
 - 
