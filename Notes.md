@@ -13,13 +13,15 @@
 - Grassy Biomes:
   - Tree Bushes
   - Wild Wheat
-  - Stone Patches
+  - Patches of:
+    - Stone
+    - Mud
+    - Dry Mud
   - Stone Boulder
   - Cobblestone Patches
     - Generates in Stone Boulder
   - Moss Carpet Patches
     - Generates on Stone Boulder
-  - Mud Patches
 
 - Swamp & Grassy Biomes:
   - Water Pool
