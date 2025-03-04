@@ -211,7 +211,12 @@
 
 - Ocean:
   - Oxyral
+    - Coral that grants Water Breathing upon interaction
   - Hydro Torch
+    - Torch that works Underwater
+  - Intact Ships
+    - Villager Ship 
+    - Pillager Ship
 
 - Beach:
   - Palm Tree
