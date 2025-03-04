@@ -213,7 +213,7 @@
 
 - Beach:
   - Palm Tree
-    - Acacia Tree with Mangrove Log, Mangrove Leaves & Cocoa Bean
+    - Acacia Tree with Mangrove Log, Mangrove Leaves & Coconut
 
 - Icey Biomes:
   - Thin Ice
