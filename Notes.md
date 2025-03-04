@@ -71,11 +71,11 @@
     - Red Sandy Biomes
     - Jungle
 
-- Prickly Cactus
+- Fruity Cactus
   - Generates in:
     - Sandy Biomes
     - Red Sandy Biomes
-  - Grows a Prickly Fruit on it
+  - Grows a Cactus Fruit on it
     - Edible
 
 - Gravely Biomes:
@@ -218,7 +218,7 @@
 - Icey Biomes:
   - Thin Ice
     - Breaks on Landed On
-  - Ice Spike
+  - Icicle
     - Waiting for snow-logged-able custom block
 
 - 
