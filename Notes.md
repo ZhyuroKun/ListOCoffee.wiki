@@ -56,16 +56,19 @@
   - Sandstone Boulder
   - Dry Grass
   - Tall Dry Grass
-  - Oasis
-    - Water Pool with Clay as the Edge
   - Suspicious Sand Patches
 
 - Red Sandy Biomes:
   - Red Dune Ground
   - Red Sandstone Patches
   - Red Sandstone Boulder
-  - Oasis
-    - Water Pool with Clay as the Edge
+
+- Oasis
+  - Water Pool with Clay as the Edge
+  - Generates in:
+    - Sandy Biomes
+    - Red Sandy Biomes
+    - Jungle
 
 - Gravely Biomes:
   - Suspicious Gravel Patches
@@ -84,9 +87,6 @@
 
 - Flowery Biomes:
   - Purple Tulip
-
-- Jungle:
-  - Clay Pool
 
 - Savanna:
   - Termite Mound
@@ -138,6 +138,8 @@
 - Snowy Biomes:
   - Hot Spring
     - Water Pool with Blackstone as the Edge
+  - Frosty Grass
+    - Waiting for snow-logged-able custom block
 
 - Flower Forest:
   - Stone Boulder
@@ -204,5 +206,7 @@
 - Icey Biomes:
   - Thin Ice
     - Breaks on Landed On
+  - Ice Spike
+    - Waiting for snow-logged-able custom block
 
 - 
