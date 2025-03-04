@@ -71,6 +71,13 @@
     - Red Sandy Biomes
     - Jungle
 
+- Prickly Cactus
+  - Generates in:
+    - Sandy Biomes
+    - Red Sandy Biomes
+  - Grows a Prickly Fruit on it
+    - Edible
+
 - Gravely Biomes:
   - Suspicious Gravel Patches
 
