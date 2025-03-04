@@ -191,6 +191,7 @@
   - Patches of:
     - Blackstone
     - Basalt
+  - Glowcrystal
 
 - Nether & The End:
   - Obsidian Boulder
