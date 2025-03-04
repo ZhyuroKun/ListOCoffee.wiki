@@ -37,7 +37,7 @@
   - Dead Grass
 
 - Nether Wastes:
-  - Pink Crystal
+  - Crimson Crystal
   - Lava Pool
     - Magma Block as the Pool Edge
   - Blaze Sprouts
