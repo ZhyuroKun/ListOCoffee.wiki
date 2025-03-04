@@ -44,6 +44,7 @@
   - Blaze Coral
   - Blaze Vent
   - Blaze Poppy
+  - Red Sand Patches
 
 - Tree-sparse Biomes:
   - Universal Pine Trees
@@ -187,6 +188,9 @@
 - Nether:
   - Nether Redstone Ore
   - Nether Lapis Lazuli Ore
+  - Patches of:
+    - Blackstone
+    - Basalt
 
 - Nether & The End:
   - Obsidian Boulder
