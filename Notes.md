@@ -199,6 +199,7 @@
     - Blackstone
     - Basalt
   - Glow Crystal
+  - Quartz Cluster
 
 - Nether & The End:
   - Obsidian Boulder
