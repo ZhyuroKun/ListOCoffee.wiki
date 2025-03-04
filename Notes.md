@@ -45,6 +45,7 @@
   - Blaze Vent
   - Blaze Poppy
   - Red Sand Patches
+  - Netherrack Spike
 
 - Tree-sparse Biomes:
   - Universal Pine Trees
