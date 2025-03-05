@@ -226,7 +226,11 @@
   - Thin Ice
     - Breaks on Landed On
   - Icicle
-    - Waiting for snow-logged-able custom block
+    - Facing up
+      - Generates on ice blocks
+        - Waiting for snow-logged-able custom block
+    - Facing down
+      - Generates under ice blocks, leaves, and wooden blocks
 
 - Viney Trees:
   - Additional Types:
@@ -240,5 +244,9 @@
 - Tree-ful Biomes:
   - Leaf Litter
   - Podzol Patches
+
+- Arid-Wet Biomes:
+  - Dry Mud Ground
+  - Mud Patches
 
 - 
