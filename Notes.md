@@ -231,6 +231,8 @@
         - Waiting for snow-logged-able custom block
     - Facing down
       - Generates under ice blocks, leaves, and wooden blocks
+    - Edible
+      - Inflicts freezing effect & short fire resistance effect
 
 - Viney Trees:
   - Additional Types:
