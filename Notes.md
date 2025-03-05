@@ -109,6 +109,9 @@
   - Coarse Dirt Ground
   - Cobblestone Boulder
 
+- Taiga Biomes:
+  - Blueberry Bush
+
 - Taiga & Dark Oak Forest:
   - Podzol Ground
   - Cobblestone Boulder
@@ -170,7 +173,7 @@
 - Cherry Grove:
   - Wild Bamboo
   - Podzol Patches
-  - Gravel Patches
+  - Gravel Pool
   - Azalea Bushes
 
 - Basalt Deltas:
