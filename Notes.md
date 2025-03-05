@@ -224,7 +224,8 @@
 
 - Icey Biomes:
   - Thin Ice
-    - Breaks on Landed On
+    - Breaks when fallen on
+     - Negate this property by wearing Ice Skates trinket
   - Icicle
     - Facing up
       - Generates on ice blocks
@@ -232,7 +233,8 @@
     - Facing down
       - Generates under ice blocks, leaves, and wooden blocks
     - Edible
-      - Inflicts freezing effect & short fire resistance effect
+      - Inflicts frostbite & 3s fire resistance
+    - Weaponable
 
 - Viney Trees:
   - Additional Types:
