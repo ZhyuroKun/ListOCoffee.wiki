@@ -149,7 +149,7 @@
 
 - Snowy Biomes:
   - Hot Spring
-    - Water Pool with Blackstone as the Edge
+    - Water Pool with Smooth Basalt as the Edge
   - Frosty Grass
     - Waiting for snow-logged-able custom block
 
@@ -255,5 +255,15 @@
 - Arid-Wet Biomes:
   - Dry Mud Ground
   - Mud Patches
+
+- Stone Variants Generation:
+  - Replaced the ore generation of these blocks below with stripe generation:
+    - Dirt at Y=27 to Y=47
+    - Coarse Dirt at Y=27 to Y=47
+    - Gravel at Y=27 to Y=47
+    - Granite
+    - Diorite
+    - Andesite
+    - Tuff at Y=≤0
 
 - 
