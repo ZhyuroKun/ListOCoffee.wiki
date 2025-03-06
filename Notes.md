@@ -10,6 +10,7 @@
   - Dead Bush
     - Tall Dead Bush
   - Tumbleweed
+  - Shrub
 
 - Grassy Biomes:
   - Tree Bushes
