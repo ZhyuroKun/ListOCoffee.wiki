@@ -71,12 +71,9 @@
     - Red Sandy Biomes
     - Jungle
 
-- Fruity Cactus
-  - Generates in:
-    - Sandy Biomes
-    - Red Sandy Biomes
-  - Grows a Cactus Fruit on it
-    - Edible
+- Cactus Fruit
+  - Generates on top of Cactus
+  - Edible
 
 - Gravely Biomes:
   - Suspicious Gravel Patches
@@ -107,6 +104,7 @@
 
 - Flowery Biomes:
   - Purple Tulip
+  - Flowery Bushes
 
 - Savanna:
   - Termite Mound
