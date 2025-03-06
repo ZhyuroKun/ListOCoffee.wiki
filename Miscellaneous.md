@@ -9,3 +9,23 @@
   - Re-bark the stripped log by interacting stripped log with bark
    - Must match the log type
   - 3x Birch log barks can be used to craft Paper
+
+- Bottle o' Dimensional Tears
+  - Recall potion made of crying obsidian's tears
+
+- Item Magnet (Revival)
+  - Attracts newrby dropped items to the user
+
+- Salt
+  - Used tor converting rotten flesh into leather
+
+- Sulfur
+  - Used for crafting gunpowder
+
+- Soulbinded Recovery Compass
+  - No longer drop upon death
+
+- Anvil Repairing
+  - Repair anvil wih iron ingot
+
+- 
