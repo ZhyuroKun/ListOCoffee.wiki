@@ -89,10 +89,12 @@
   - Duckweed
 
 - Mushroom Island:
-  - Mycelium Grass
+  - Mushroots
+  - Mushprouts
   - Mushroom Caps
   - Dripstone Patches
   - Dripstone Spikes
+  - Natural Spawning Brown Mooshroom
 
 - Flowery Biomes:
   - Purple Tulip
