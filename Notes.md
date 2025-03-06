@@ -7,8 +7,9 @@
   - Water Lily
 
 - Arid Biomes:
-  - Dead Bush:
+  - Dead Bush
     - Tall Dead Bush
+  - Tumbleweed
 
 - Grassy Biomes:
   - Tree Bushes
@@ -37,7 +38,7 @@
   - Dead Grass
 
 - Nether Wastes:
-  - Crimson Crystal
+  - Crimsonite
   - Lava Pool
     - Magma Block as the Pool Edge
   - Blaze Sprouts
@@ -88,6 +89,16 @@
   - Reeds
   - Duckweed
 
+- River:
+  - Treasure Sediments
+    - Blocks that drops it's normal block/'s loot & iron/gold nuggets:
+     - Dirt
+     - Clay
+     - Sand
+     - Gravel
+       - Integration: Drops custom nuggets
+    - Generates in patches
+
 - Mushroom Island:
   - Mushroots
   - Mushprouts
@@ -114,6 +125,9 @@
 - Taiga Biomes:
   - Blueberry Bush
 
+- Dark Oak:
+  - Luminine
+
 - Taiga & Dark Oak Forest:
   - Podzol Ground
   - Cobblestone Boulder
@@ -130,7 +144,7 @@
   - Withered Bone Block
   - Withered Bone Fossil
   - Withered Roots
-  - Soul Crystal
+  - Soulium
 
 - The End:
   - Columns of:
@@ -269,5 +283,10 @@
     - Tuff at Y=≤0
     - Smooth Basalt at Ocean
     - Clay at Lush Cave
+
+- Tree Variants:
+  - Thick Oak
+  - Thin Dark Oak
+  - Thin Pale Oak
 
 - 
