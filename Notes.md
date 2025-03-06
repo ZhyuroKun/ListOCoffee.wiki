@@ -258,12 +258,14 @@
 
 - Stone Variants Generation:
   - Replaced the ore generation of these blocks below with stripe generation:
-    - Dirt at Y=27 to Y=47
-    - Coarse Dirt at Y=27 to Y=47
-    - Gravel at Y=27 to Y=47
+    - Dirt at Y=≥-20
+    - Coarse Dirt at Y=≥-20
+    - Gravel at Y=≥-20
     - Granite
     - Diorite
     - Andesite
     - Tuff at Y=≤0
+    - Smooth Basalt at Ocean
+    - Clay at Lush Cave
 
 - 
