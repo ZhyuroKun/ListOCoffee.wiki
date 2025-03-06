@@ -40,14 +40,11 @@
 
 - Nether Wastes:
   - Crimsonite
-  - Lava Pool
-    - Magma Block as the Pool Edge
-  - Blaze Sprouts
-  - Blaze Coral
-  - Blaze Vent
-  - Blaze Poppy
+  - Netherspike
+  - Nethercoral
+  - Basalt Vent
   - Red Sand Patches
-  - Netherrack Spike
+  - Netherrack Column
 
 - Tree-sparse Biomes:
   - Universal Pine Trees
@@ -162,7 +159,6 @@
   - Patches of:
     - Obsidian
     - Crying Obsidian
-  - Bone Fossil
 
 - Snowy Biomes:
   - Hot Spring
@@ -197,17 +193,21 @@
   - Basalt Vent
 
 - Deep Dark:
-  - Sculk Bone
-  - Sculk Bone Fossil
-  - Sculk Grass
+  - Sculkroots
+  - Sculkprouts
+
+- The End & Deep Dark:
+  - Bone Fossil
 
 - Stony Peaks:
   - Magma Block Blob
-  - Lava Pool
-    - Basalt as the Pool Edge
   - Blackstone Ground
   - Tuff Ground
   - Smooth Basalt Ground
+
+- Nether Wastes & Stony Peaks:
+  - Lava Pool
+    - Blackstone as the Pool Edge
 
 - Taiga & Extreme Hills:
   - Hot Spring
