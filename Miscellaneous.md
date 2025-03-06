@@ -25,7 +25,7 @@
 - Soulbinded Recovery Compass
   - No longer drop upon death
 
-- Anvil Repairing
+- Anvil Restoration
   - Repair anvil wih iron ingot
 
 - 
