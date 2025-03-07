@@ -29,4 +29,18 @@
   - Repair anvil wih iron ingot
 
 - Spelunk'o
-    - Disable ore generation unexposed to air
+  - Disable ore generation unexposed to air
+
+- Berry Foods:
+  - Berry Juice
+    - Grants Regeneration 0:15 upon consumed
+  - Berry Bowl
+    - Grants 3x Hunger & Saturation than Berry
+
+- 
+
+- 
+
+- 
+
+- 
