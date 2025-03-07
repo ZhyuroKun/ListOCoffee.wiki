@@ -107,7 +107,9 @@
   - Natural Spawning Brown Mooshroom
 
 - Flowery Biomes:
-  - Purple Tulip
+  - Colourful Roses
+    - Especially Purple
+    - Comes with Bush version
   - Flowery Bushes
   - Colourful Wildflowers
 
@@ -184,6 +186,8 @@
   - Hot Spring
     - Water Pool with Smooth Basalt as the Edge
   - Frosty Grass
+    - Waiting for snow-logged-able custom block
+  - Snowy Sprouts
     - Waiting for snow-logged-able custom block
 
 - Flower Forest:
