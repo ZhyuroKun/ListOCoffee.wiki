@@ -28,4 +28,5 @@
 - Anvil Restoration
   - Repair anvil wih iron ingot
 
-- 
+- Spelunk'o
+    - Disable ore generation unexposed to air
