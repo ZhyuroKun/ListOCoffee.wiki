@@ -101,15 +101,14 @@
 - Mushroom Island:
   - Mushroots
   - Mushprouts
-  - Mushroom Caps
+  - Small Mushroom Clumps
+  - Huge Mushroom Caps
   - Dripstone Patches
   - Dripstone Spikes
   - Natural Spawning Brown Mooshroom
 
 - Flowery Biomes:
-  - Colourful Roses
-    - Especially Purple
-    - Comes with Bush version
+  - Lavender
   - Flowery Bushes
   - Colourful Wildflowers
 
