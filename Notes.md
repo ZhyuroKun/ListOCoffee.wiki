@@ -109,7 +109,7 @@
 - Flowery Biomes:
   - Purple Tulip
   - Flowery Bushes
-  - Colourful Petals
+  - Colourful Wildflowers
 
 - Savanna:
   - Termite Mound
