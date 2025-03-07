@@ -288,6 +288,7 @@
 - Tree-ful Biomes:
   - Leaf Litter
   - Podzol Patches
+  - Shelf Mushrooms
 
 - Arid-Wet Biomes:
   - Dry Mud Ground
