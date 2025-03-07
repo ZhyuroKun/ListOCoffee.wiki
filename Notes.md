@@ -135,7 +135,7 @@
 - Cave:
   - Wild Cobweb
   - Hanging Cobweb
-  - Cobroot
+  - Cobstone
   - Cave Spider Egg
   - Mycelium Patches
     - Huge Mushrooms grows on it
