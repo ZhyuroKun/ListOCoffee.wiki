@@ -3,8 +3,9 @@
   - Mangrove-like Swamp Tree
 
 - Swamp & Mangrove Swamp:
-  - Glowing Plant
   - Water Lily
+
+- Hanging Leaves
 
 - Arid Biomes:
   - Dead Bush
@@ -58,6 +59,7 @@
   - Dry Grass
   - Tall Dry Grass
   - Suspicious Sand Patches
+    - Added Nautilus Shell in the loot pool
 
 - Red Sandy Biomes:
   - Red Dune Ground
@@ -77,6 +79,7 @@
 
 - Gravely Biomes:
   - Suspicious Gravel Patches
+    - Added Nautilus Shell in the loot pool
 
 - Shallow Water Biomes:
   - Cattail
@@ -123,18 +126,20 @@
 
 - Dark Oak:
   - Luminine
+  - Cobweb as Dark Oak Tree Decoration
 
 - Taiga & Dark Oak Forest:
   - Podzol Ground
   - Cobblestone Boulder
 
 - Cave:
-  - Cobweb
-  - Cobvine
+  - Wild Cobweb
+  - Hanging Cobweb
   - Cobroot
   - Cave Spider Egg
   - Mycelium Patches
     - Huge Mushrooms grows on it
+  - Small Aquifer
 
 - Soul Sand Valley:
   - Withered Bone Block
@@ -282,10 +287,5 @@
     - Tuff at Y=≤0
     - Smooth Basalt at Ocean
     - Clay at Lush Cave
-
-- Tree Variants:
-  - Thick Oak
-  - Thin Dark Oak
-  - Thin Pale Oak
 
 - 
