@@ -41,6 +41,7 @@
 
 - Nether Wastes:
   - Crimsonite
+    - Generates in Patches & Column
   - Netherspike
   - Nethercoral
   - Basalt Vent
@@ -108,6 +109,7 @@
 - Flowery Biomes:
   - Purple Tulip
   - Flowery Bushes
+  - Colourful Petals
 
 - Savanna:
   - Termite Mound
@@ -124,8 +126,9 @@
 - Taiga Biomes:
   - Blueberry Bush
 
-- Dark Oak:
+- Dark Forest:
   - Luminine
+    - Generates in Patches & Column
   - Cobweb as Dark Oak Tree Decoration
 
 - Taiga & Dark Oak Forest:
@@ -140,12 +143,20 @@
   - Mycelium Patches
     - Huge Mushrooms grows on it
   - Small Aquifer
+  - Cave Roots
 
 - Soul Sand Valley:
   - Withered Bone Block
   - Withered Bone Fossil
   - Withered Roots
+  - Soul Sprouts
   - Soulium
+    - Generates in Patches & Column
+  - Soul Magma Block
+    - Generates in Patches
+  - Soul Ice
+    - Generates in Patches & Column
+  
 
 - The End:
   - Columns of:
@@ -157,11 +168,17 @@
     - Blackstone
     - Smooth Basalt
   - Chorus Grass
+  - End Spikes
   - Chorus Flower
   - End Pool
   - Patches of:
     - Obsidian
     - Crying Obsidian
+  - Floaties of:
+    - End Stone
+    - Obsidian
+    - Amethyst
+  
 
 - Snowy Biomes:
   - Hot Spring
