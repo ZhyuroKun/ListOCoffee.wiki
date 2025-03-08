@@ -110,9 +110,11 @@
 
 - Flowery Biomes:
   - Lavender
-  - Lavender Tree
+  - Wisteria Trees
+    - Comes in Purple, Pink, Blue & White colors
   - Flowery Bushes
-  - Colourful Wildflowers
+    - Comes in Purple, Pink, Blue & White colors
+  - Purple & Blue Wildflowers
 
 - Savanna:
   - Termite Mound
