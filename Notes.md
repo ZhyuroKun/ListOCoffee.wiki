@@ -120,6 +120,9 @@
   - Baobab Tree
     - Dark Oak Tree with Acacia Log & Leaves
 
+- Oak Forest, Birch Forest:
+  - Tree Branch
+
 - Oak Forest, Birch Forest & Savanna:
   - Coarse Dirt Ground
   - Cobblestone Boulder
