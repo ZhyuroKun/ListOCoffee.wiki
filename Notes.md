@@ -120,6 +120,14 @@
   - Baobab Tree
     - Dark Oak Tree with Acacia Log & Leaves
 
+- Oak Forest:
+  - Autumnal Trees
+    - Oak Trees with Red, Orange & Yellow-colored Spruce Leaves
+
+- Birch Forest:
+  - Aspen Tree
+    - Birch Tree with Yellow Leaves
+
 - Oak Forest, Birch Forest:
   - Tree Branch
 
