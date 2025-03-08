@@ -247,7 +247,7 @@
 
 - Oak Forest, Taiga & Dark Forest:
   - Autumnal Trees
-    - Respective Trees with Red, Orange & Yellow-colored Spruce Leaves
+    - Respective Trees with Red, Orange, Yellow & Brown-colored Spruce Leaves
 
 - Nether:
   - Nether Redstone Ore
