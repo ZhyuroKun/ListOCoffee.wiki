@@ -121,16 +121,13 @@
   - Baobab Tree
     - Dark Oak Tree with Acacia Log & Leaves
 
-- Oak Forest:
-  - Autumnal Trees
-    - Oak Trees with Red, Orange & Yellow-colored Spruce Leaves
-
 - Birch Forest:
   - Aspen Tree
     - Birch Tree with Yellow Leaves
 
-- Oak Forest, Birch Forest:
+- Oak Forest & Birch Forest:
   - Tree Branch
+  - Shelf Mushrooms
 
 - Oak Forest, Birch Forest & Savanna:
   - Coarse Dirt Ground
@@ -201,8 +198,7 @@
   - Snowy Sprouts
     - Waiting for snow-logged-able custom block
 
-- Flower Forest:
-  - Stone Boulder
+- Flower Forest & Bamboo Jungle:
   - Wild Cherry Tree
 
 - Pale Oak Forest:
@@ -247,6 +243,10 @@
 - Taiga & Extreme Hills:
   - Hot Spring
     - Water Pool with Calcite as the Edge
+
+- Oak Forest & Taiga:
+  - Autumnal Trees
+    - Respective Trees with Red, Orange & Yellow-colored Spruce Leaves
 
 - Nether:
   - Nether Redstone Ore
@@ -303,7 +303,6 @@
 - Tree-ful Biomes:
   - Leaf Litter
   - Podzol Patches
-  - Shelf Mushrooms
 
 - Arid-Wet Biomes:
   - Dry Mud Ground
