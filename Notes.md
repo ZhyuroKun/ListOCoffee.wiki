@@ -320,5 +320,6 @@
     - Tuff at Y=≤0
     - Smooth Basalt at Ocean
     - Clay at Lush Cave
+    - Mud at Lush Cave
 
 - 
