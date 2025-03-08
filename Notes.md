@@ -109,6 +109,7 @@
 
 - Flowery Biomes:
   - Lavender
+  - Lavender Tree
   - Flowery Bushes
   - Colourful Wildflowers
 
