@@ -73,6 +73,7 @@
     - Sandy Biomes
     - Red Sandy Biomes
     - Jungle
+    - Cherry Grove
 
 - Cactus Fruit
   - Generates on top of Cactus
@@ -244,7 +245,7 @@
   - Hot Spring
     - Water Pool with Calcite as the Edge
 
-- Oak Forest & Taiga:
+- Oak Forest, Taiga & Dark Forest:
   - Autumnal Trees
     - Respective Trees with Red, Orange & Yellow-colored Spruce Leaves
 
