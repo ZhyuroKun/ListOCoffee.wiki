@@ -144,7 +144,7 @@
     - Generates in Patches & Column
   - Cobweb as Dark Oak Tree Decoration
 
-- Taiga & Dark Oak Forest:
+- Taiga & Dark Forest:
   - Podzol Ground
   - Cobblestone Boulder
 
@@ -191,7 +191,6 @@
     - End Stone
     - Obsidian
     - Amethyst
-  
 
 - Snowy Biomes:
   - Hot Spring
@@ -247,9 +246,12 @@
   - Hot Spring
     - Water Pool with Calcite as the Edge
 
+- Oak Forest & Dark Forest:
+  - Apple
+
 - Oak Forest, Taiga & Dark Forest:
   - Autumnal Trees
-    - Respective Trees with Red, Orange, Yellow & Brown-colored Spruce Leaves
+    - Respective Trees with Red, Orange, Yellow & Brown-colored Spruce Leave
 
 - Nether:
   - Nether Redstone Ore
@@ -323,5 +325,3 @@
     - Smooth Basalt at Ocean
     - Clay at Lush Cave
     - Mud at Lush Cave
-
-- 
