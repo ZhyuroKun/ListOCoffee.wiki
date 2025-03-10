@@ -35,12 +35,4 @@
   - Berry Juice
     - Grants Regeneration 0:15 upon consumed
   - Berry Bowl
-    - Grants 3x Hunger & Saturation than Berry
-
-- 
-
-- 
-
-- 
-
-- 
+    - Grants 3x Hunger & Saturation than Berry 
