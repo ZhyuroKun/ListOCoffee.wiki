@@ -5,7 +5,11 @@
 - Swamp & Mangrove Swamp:
   - Water Lily
 
-- Hanging Leaves
+- Tree-ful Biomes:
+  - Leaf Litter
+  - Fresh Leaf Litter
+  - Podzol Patches
+  - Hanging Leaves
 
 - Arid Biomes:
   - Dead Bush
@@ -59,13 +63,19 @@
   - Sandstone Boulder
   - Dry Grass
   - Tall Dry Grass
-  - Suspicious Sand Patches
-    - Added Nautilus Shell in the loot pool
+  - Sand Patches of:
+    - Nautilus
+    - Iron Nugget
+    - Gold Nugget
 
 - Red Sandy Biomes:
   - Red Dune Ground
   - Red Sandstone Patches
   - Red Sandstone Boulder
+  - Red Sand Patches of:
+    - Nautilus
+    - Iron Nugget
+    - Gold Nugget
 
 - Oasis
   - Water Pool with Clay as the Edge
@@ -80,8 +90,10 @@
   - Edible
 
 - Gravely Biomes:
-  - Suspicious Gravel Patches
-    - Added Nautilus Shell in the loot pool
+  - Gravel Patches of:
+    - Nautilus
+    - Iron Nugget
+    - Gold Nugget
 
 - Shallow Water Biomes:
   - Cattail
@@ -130,7 +142,7 @@
 
 - Oak Forest & Birch Forest:
   - Tree Branch
-  - Shelf Mushrooms
+  - Bark Mushrooms
 
 - Oak Forest, Birch Forest & Savanna:
   - Coarse Dirt Ground
@@ -307,6 +319,7 @@
 
 - Tree-ful Biomes:
   - Leaf Litter
+  - Fresh Leaf Litter
   - Podzol Patches
 
 - Arid-Wet Biomes:
