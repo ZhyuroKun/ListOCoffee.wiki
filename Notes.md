@@ -184,7 +184,10 @@
     - Huge Mushrooms grows on it
   - Small Aquifer
   - Tangle Roots
+    - Generates below dirt
   - Caveshroom
+    - Can be used as Wood material alternative
+    - Can be consumed to grant Haste
 
 - Soul Sand Valley:
   - Withered Bone Block
