@@ -1,3 +1,17 @@
+- Extra Grasses:
+  - Increases Grass generation rate & Allows it to generate in:
+    - Snowy Plains
+    - Snowy Taiga
+    - Grove
+  - Increases Dry Grass generation rate & Allows it to generate in:
+    - Beach
+
+- Headbump-less Trees applies to:
+  - (Non-Fancy) Oak
+  - Birch
+  - Tall Birch
+  - (Non-Mega) Jungle
+
 - Swamp:
   - Mud Ground
   - Mangrove-like Swamp Tree
@@ -222,9 +236,19 @@
   - Cobweb as Pale Oak Tree Decoration
 
 - Fallen Trees:
-  - Universal Variants
-  - Mushroom Decoration
-  - Moss Carpet Decoration
+  - Fallen Oak Tree in:
+    - Swamp
+  - Additional Fallen Trees for:
+    - Mega Jungle
+    - Acacia
+    - Dark Oak
+    - Cherry
+    - Mangrove
+    - Tall Mangrove
+    - Pale Oak
+  - Additional Decoration of:
+    - Mushrooms
+    - Moss Carpet
 
 - Stone Beach:
   - Coral Pool
