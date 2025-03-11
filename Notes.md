@@ -77,6 +77,7 @@
 
 - Sandy Biomes:
   - Dune Ground
+  - Cobbled Sandstone Patches
   - Sandstone Patches
   - Sandstone Boulder
   - Dry Grass
@@ -84,6 +85,7 @@
 
 - Red Sandy Biomes:
   - Red Dune Ground
+  - Cobbled Red Sandstone Patches
   - Red Sandstone Patches
   - Red Sandstone Boulder
 
