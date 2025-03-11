@@ -1,7 +1,7 @@
 - Phantom Frame
   - Phase-through-able blocks
 
-- Soul Bind
+- Soulbind
   - Keeps items in inventory upon death
 
 - Log Bark
@@ -16,12 +16,6 @@
 - Item Magnet (Revival)
   - Attracts newrby dropped items to the user
 
-- Salt
-  - Used tor converting rotten flesh into leather
-
-- Sulfur
-  - Used for crafting gunpowder
-
 - Soulbinded Recovery Compass
   - No longer drop upon death
 
@@ -29,10 +23,4 @@
   - Repair anvil wih iron ingot
 
 - Spelunk'o
-  - Disable ore generation unexposed to air
-
-- Berry Foods:
-  - Berry Juice
-    - Grants Regeneration 0:15 upon consumed
-  - Berry Bowl
-    - Grants 3x Hunger & Saturation than Berry 
+  - Disable ore generation unexposed to air 
