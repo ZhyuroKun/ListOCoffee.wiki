@@ -169,7 +169,7 @@
   - Mycelium Patches
     - Huge Mushrooms grows on it
   - Small Aquifer
-  - Cave Roots
+  - Tangle Roots
 
 - Soul Sand Valley:
   - Withered Bone Block
