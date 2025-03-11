@@ -23,4 +23,7 @@
   - Repair anvil wih iron ingot
 
 - Spelunk'o
-  - Disable ore generation unexposed to air 
+  - Disable ore generation unexposed to air
+
+- Nether Remastered
+  - Obtain an item to be granted the access to enter the Nether dimension
