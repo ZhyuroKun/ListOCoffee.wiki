@@ -51,7 +51,7 @@
   - Basalt Vent
   - Red Sand Patches
   - Netherrack Column
-  - Cinder Fungus
+  - Ember Fungus
 
 - Tree-sparse Biomes:
   - Universal Pine Trees
