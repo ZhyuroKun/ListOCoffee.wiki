@@ -170,6 +170,7 @@
     - Huge Mushrooms grows on it
   - Small Aquifer
   - Tangle Roots
+  - Caveshroom
 
 - Soul Sand Valley:
   - Withered Bone Block
@@ -268,7 +269,7 @@
     - Respective Trees with Red, Orange, Yellow & Brown-colored Spruce Leave
 
 - Dark Forest, Cave & Deep Dark:
-  - Luminous Mushroom
+  - Lumshroom
 
 - Nether:
   - Nether Redstone Ore
