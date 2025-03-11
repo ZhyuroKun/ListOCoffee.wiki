@@ -182,7 +182,7 @@
     - Generates in Patches
   - Soul Ice
     - Generates in Patches & Column
-  
+  - Soul Fungus
 
 - The End:
   - Columns of:
@@ -266,6 +266,9 @@
 - Oak Forest, Taiga & Dark Forest:
   - Autumnal Trees
     - Respective Trees with Red, Orange, Yellow & Brown-colored Spruce Leave
+
+- Dark Forest, Cave & Deep Dark:
+  - Luminous Mushroom
 
 - Nether:
   - Nether Redstone Ore
