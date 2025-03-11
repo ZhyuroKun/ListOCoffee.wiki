@@ -66,6 +66,9 @@
   - Red Sand Patches
   - Netherrack Column
   - Ember Fungus
+  - Sulfur
+    - Generates in Patches
+    - Used to craft Gunpowder
 
 - Tree-sparse Biomes:
   - Universal Pine Trees
@@ -78,19 +81,11 @@
   - Sandstone Boulder
   - Dry Grass
   - Tall Dry Grass
-  - Sand Patches of:
-    - Nautilus
-    - Iron Nugget
-    - Gold Nugget
 
 - Red Sandy Biomes:
   - Red Dune Ground
   - Red Sandstone Patches
   - Red Sandstone Boulder
-  - Red Sand Patches of:
-    - Nautilus
-    - Iron Nugget
-    - Gold Nugget
 
 - Oasis
   - Water Pool with Clay as the Edge
@@ -104,27 +99,11 @@
   - Generates on top of Cactus
   - Edible
 
-- Gravely Biomes:
-  - Gravel Patches of:
-    - Nautilus
-    - Iron Nugget
-    - Gold Nugget
-
 - Shallow Water Biomes:
   - Cattail
   - Marsh
   - Reeds
   - Duckweed
-
-- River:
-  - Treasure Sediments
-    - Blocks that drops it's normal block/'s loot & iron/gold nuggets:
-     - Dirt
-     - Clay
-     - Sand
-     - Gravel
-       - Integration: Drops custom nuggets
-    - Generates in patches
 
 - Mushroom Island:
   - Mushroots
@@ -185,9 +164,18 @@
   - Small Aquifer
   - Tangle Roots
     - Generates below dirt
-  - Caveshroom
+  - Mushwood
     - Can be used as Wood material alternative
     - Can be consumed to grant Haste
+    - Generates as:
+      - Blocks as Huge Mushroom & Cap
+      - Bark Mushroom on cave walls, log bark & underground wooden structure walls
+  - Inkshrooms
+    - Comes in Black, White & Glow variants
+    - Used to craft Black Dye, White Dye & Glow Ink Sac respectively
+    - Glow Inkshroom:
+      - Generates at Y=≤0
+      - Also Generates in Dark Forest & Deep Dark
 
 - Soul Sand Valley:
   - Withered Bone Block
@@ -295,9 +283,6 @@
   - Autumnal Trees
     - Respective Trees with Red, Orange, Yellow & Brown-colored Spruce Leave
 
-- Dark Forest, Cave & Deep Dark:
-  - Lumshroom
-
 - Nether:
   - Nether Redstone Ore
   - Nether Lapis Lazuli Ore
@@ -371,3 +356,30 @@
     - Smooth Basalt at Ocean
     - Clay at Lush Cave
     - Mud at Lush Cave
+
+- Goat:
+  - Drops Mutton
+
+- Treasure Sediments
+  - Comes in variations of:
+    - Dirt
+    - Clay
+    - Sand
+    - Red Sand
+    - Gravel
+  - Drops:
+     - It's normal block/'s loot
+     - Iron Nugget/Gold Nugget/Nautilus Shell respectively
+  - Generates:
+    - In Patches
+    - In everywhere their normal block variation can generate
+
+- River & Ocean:
+  - Salt
+     - Uses:
+       - Convert Rotten Flesh to Leather
+       - Craft Bonemeal
+     - Generates in Patches
+
+- Berry Juice
+  - Grants Regeneration 0:15 upon consumed
