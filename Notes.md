@@ -401,3 +401,4 @@
     - Netherrack as Outer Layer
     - Blackstone as Middle Layer
     - Quartz Ore & Clusters as Inner Layer
+  - For the Additional Crystals
