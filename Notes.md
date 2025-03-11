@@ -381,5 +381,21 @@
        - Craft Bonemeal
      - Generates in Patches
 
-- Berry Juice
-  - Grants Regeneration 0:15 upon consumed
+- Universal Ores:
+  - Comes in variations of:
+    - Overworld Ores:
+      - Granite
+      - Diorite
+      - Andesite
+      - Tuff
+      - Calcite
+      - Smooth Basalt
+      - Dripstone
+    - Nether Ores:
+      - Blackstone
+
+- Additional Geodes:
+  - Quartz Geode
+    - Netherrack as Outer Layer
+    - Blackstone as Middle Layer
+    - Quartz Ore & Clusters as Inner Layer
