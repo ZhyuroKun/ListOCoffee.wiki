@@ -51,6 +51,7 @@
   - Basalt Vent
   - Red Sand Patches
   - Netherrack Column
+  - Cinder Fungus
 
 - Tree-sparse Biomes:
   - Universal Pine Trees
@@ -203,6 +204,7 @@
     - End Stone
     - Obsidian
     - Amethyst
+  - Void Fungus
 
 - Snowy Biomes:
   - Hot Spring
