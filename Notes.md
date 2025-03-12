@@ -66,6 +66,7 @@
   - Red Sand Patches
   - Netherrack Column
   - Ember Fungus
+  - Ember Rose
   - Sulfur
     - Generates in Patches
     - Used to craft Gunpowder
@@ -191,6 +192,7 @@
   - Soul Ice
     - Generates in Patches & Column
   - Soul Fungus
+  - Soul Rose
 
 - The End:
   - Columns of:
