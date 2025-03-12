@@ -286,13 +286,11 @@
     - Respective Trees with Red, Orange, Yellow & Brown-colored Spruce Leave
 
 - Nether:
-  - Nether Redstone Ore
-  - Nether Lapis Lazuli Ore
   - Patches of:
     - Blackstone
     - Basalt
-  - Glow Crystal
-  - Quartz Cluster
+  - Glow Clusters
+  - Quartz Clusters
 
 - Nether & The End:
   - Obsidian Boulder
@@ -398,7 +396,32 @@
 
 - Additional Geodes:
   - Quartz Geode
-    - Netherrack as Outer Layer
+    - Smooth Basalt as Outer Layer
     - Blackstone as Middle Layer
-    - Quartz Ore & Clusters as Inner Layer
-  - For the Additional Crystals
+    - Netherrack as Inner Layer
+    - Quartz Ore as Inner Patches
+    - Quartz Clusters as Decoration
+  - Glowstone Geode
+    - Smooth Basalt as Outer Layer
+    - Blackstone as Middle Layer
+    - Netherrack as Inner Layer
+    - Glowstone as Inner Patches
+    - Glow Clusters as Decoration
+  - Crimsonite Geode
+    - Smooth Basalt as Outer Layer
+    - Blackstone as Middle Layer
+    - Crimsonite as Inner Layer
+    - Budding Crimsonite as Inner Patches
+    - Crimsonite Clusters as Decoration
+  - Soulium Geode
+    - Smooth Basalt as Outer Layer
+    - Blackstone as Middle Layer
+    - Soulium as Inner Layer
+    - Budding Soulium as Inner Patches
+    - Soulium Clusters as Decoration
+  - Luminine Geode
+    - Smooth Basalt as Outer Layer
+    - Calcite as Middle Layer
+    - Luminine as Inner Layer
+    - Budding Luminine as Inner Patches
+    - Luminine Clusters as Decoration
